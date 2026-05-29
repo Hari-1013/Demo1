@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instamart Clone</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f5f5f5;
+    }
+
+    header{
+      background:#ff5200;
+      color:white;
+      padding:15px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    header h1{
+      font-size:30px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      font-weight:bold;
+    }
+
+    .hero{
+      background:url('https://images.unsplash.com/photo-1542838132-92c53300491e?q=80&w=1200&auto=format&fit=crop') center/cover;
+      height:400px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      color:white;
+      text-align:center;
+    }
+
+    .hero h2{
+      font-size:50px;
+      margin-bottom:15px;
+      text-shadow:2px 2px 5px black;
+    }
+
+    .hero p{
+      font-size:20px;
+      margin-bottom:20px;
+      text-shadow:1px 1px 4px black;
+    }
+
+    .btn{
+      padding:12px 25px;
+      background:#ff5200;
+      color:white;
+      text-decoration:none;
+      border-radius:5px;
+      font-size:18px;
+    }
+
+    .categories{
+      padding:50px 20px;
+      text-align:center;
+    }
+
+    .categories h2{
+      margin-bottom:30px;
+      font-size:35px;
+    }
+
+    .category-container{
+      display:flex;
+      justify-content:center;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .card{
+      background:white;
+      width:220px;
+      padding:20px;
+      border-radius:12px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card img{
+      width:100%;
+      height:150px;
+      object-fit:cover;
+      border-radius:10px;
+    }
+
+    .card h3{
+      margin:15px 0 10px;
+    }
+
+    .offers{
+      background:#fff3e0;
+      padding:50px 20px;
+      text-align:center;
+    }
+
+    .offers h2{
+      font-size:35px;
+      margin-bottom:20px;
+      color:#ff5200;
+    }
+
+    .offers p{
+      font-size:20px;
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+      .hero h2{
+        font-size:35px;
+      }
+
+      .hero p{
+        font-size:16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Instamart</h1>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Groceries</a>
+      <a href="#">Offers</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Groceries Delivered in 10 Minutes</h2>
+    <p>Fresh vegetables, fruits, snacks & more at your doorstep.</p>
+
+    <a href="#" class="btn">Order Now</a>
+  </section>
+
+  <section class="categories">
+
+    <h2>Shop by Categories</h2>
+
+    <div class="category-container">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?q=80&w=500&auto=format&fit=crop" alt="">
+        <h3>Vegetables</h3>
+        <p>Fresh farm vegetables delivered fast.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?q=80&w=500&auto=format&fit=crop" alt="">
+        <h3>Fruits</h3>
+        <p>Healthy and juicy fruits everyday.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?q=80&w=500&auto=format&fit=crop" alt="">
+        <h3>Snacks</h3>
+        <p>Chips, biscuits and instant snacks.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?q=80&w=500&auto=format&fit=crop" alt="">
+        <h3>Beverages</h3>
+        <p>Cold drinks, juices and energy drinks.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="offers">
+    <h2>Special Offers</h2>
+    <p>Get up to 50% OFF on your first order!</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Instamart Clone | Fast Delivery Service</p>
+  </footer>
+
+</body>
+</html>
